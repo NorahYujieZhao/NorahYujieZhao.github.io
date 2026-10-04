@@ -92,6 +92,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <div class="trigger">
     
     <a class="page-link" href="#bio"><b>Biography</b></a>
+    <a class="page-link" href="#experience"><b>Internships</b></a>
     <a class="page-link" href="#news"><b>News</b></a>
 
     <a class="page-link" href="#publications"><b>Publications</b></a>
@@ -184,10 +185,43 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <div class="bio-body">
     <ul class="research-interests-list">
       <li>Self-Evolving Agent Systems</li>
-      <li>Physical AI and Robotic Agents</li>
+      <li>Digital and Physical Agents</li>
     </ul>
   </div>
 </div>
+
+
+<div id="experience" class="bio section-spacing">
+  <h1 class="md-heading text-left section-title">
+    <img src="images/icon/ava3.png" class="icon" alt="Description of the icon">
+    Internships
+  </h1>
+  <ul class="exp-list">
+    <li class="exp-item">
+      <img class="exp-logo" src="images/logos/google.svg" alt="Google logo">
+      <div class="exp-body">
+        <div class="exp-head">
+          <span class="exp-company">Google</span>
+          <span class="exp-date">Apr. 2026 &ndash; Sep. 2026</span>
+        </div>
+        <div class="exp-role">Student Researcher, Auto System Evolution</div>
+        <div class="exp-mentor">Mentor: Sheng Li</div>
+      </div>
+    </li>
+    <li class="exp-item">
+      <img class="exp-logo" src="images/logos/intel.svg" alt="Intel logo">
+      <div class="exp-body">
+        <div class="exp-head">
+          <span class="exp-company">Intel</span>
+          <span class="exp-date">Jun. 2025 &ndash; Sep. 2025</span>
+        </div>
+        <div class="exp-role">Research Intern, AI Team</div>
+        <div class="exp-mentor">Mentors: Ke Ding, Yang Wang</div>
+      </div>
+    </li>
+  </ul>
+</div>
+
 
 
 <div id="news" class="bio section-spacing">
@@ -216,14 +250,26 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <div id="publications" class="publications section-spacing">
   <h1 class="md-heading text-left section-title">
     <img src="images/icon/ava4.png" class="icon" alt="Description of the icon">
-    First Author Publications
+    Publications
   </h1>
-  <p class="section-subtitle">Full list available on <a href="https://scholar.google.com/citations?user=Knx9mj0AAAAJ&hl" target="_blank">Google Scholar</a></p>
+  <p class="section-subtitle">* denotes equal contribution. Also on <a href="https://scholar.google.com/citations?user=Knx9mj0AAAAJ&hl" target="_blank">Google Scholar</a>.</p>
+
+  <div class="pub-toolbar">
+    <div class="pub-filters" role="group" aria-label="Filter publications by topic">
+      <button type="button" class="pub-filter active" data-filter="all">All</button>
+      <button type="button" class="pub-filter" data-filter="agent">Agent</button>
+      <button type="button" class="pub-filter" data-filter="rl">RL / Post-Training</button>
+      <button type="button" class="pub-filter" data-filter="memory">Agent Memory</button>
+      <button type="button" class="pub-filter" data-filter="eval">Agent Evaluation</button>
+      <button type="button" class="pub-filter" data-filter="agentsys">Agent System</button>
+      <button type="button" class="pub-filter" data-filter="arch">System / Arch</button>
+    </div>
+  </div>
 
   <div class="pub-list">
     <ul class="publication-list">
 
-      <li class="publication-item">
+      <li class="publication-item" data-selected="1" data-tags="agent memory eval">
         <div class="pub-title">AMA-Bench: Evaluating Long-Horizon Memory for Agentic Applications</div>
         <div class="pub-authors"><strong>Yujie Zhao</strong>, Boqin Yuan, Junbo Huang, Haocheng Yuan, Zhongming Yu, Haozhou Xu, Lanxiang Hu, Abhilash Shankarampeta, Zimeng Huang, Wentao Ni, Yuandong Tian, Jishen Zhao</div>
         <div class="pub-venue">ICML 2026</div>
@@ -236,7 +282,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </div>
       </li>
 
-      <li class="publication-item">
+      <li class="publication-item" data-selected="1" data-tags="agent rl agentsys">
         <div class="pub-title">MetaAgent-X: Breaking the Ceiling of Automatic Multi-Agent Systems via End-to-End Reinforcement Learning</div>
         <div class="pub-authors">Yaolun Zhang*, <strong>Yujie Zhao*</strong>, Nan Wang, Yiran Wu, Jiayu Chang, Yizhao Chen, Qingyun Wu, Jishen Zhao, Huazheng Wang</div>
         <div class="pub-venue">Under Review, 2026</div>
@@ -245,7 +291,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </div>
       </li>
 
-      <li class="publication-item">
+      <li class="publication-item" data-selected="1" data-tags="memory arch">
+        <div class="pub-title">HiddenRAG: Minimizing Retrieval-Augmented Generation Latency via In-Storage Processing</div>
+        <div class="pub-authors">Zhongzhi Yu, <strong>Yujie Zhao</strong>, Sixu Li, Yujie Wang, Chaojian Li, Amrit Khera, Shruti Belgali, Yang (Katie) Zhao, Yingyan (Celine) Lin</div>
+        <div class="pub-venue">ICCAD 2026</div>
+      </li>
+
+      <li class="publication-item" data-selected="1" data-tags="agent rl">
         <div class="pub-title">PRO-V-R1: Reasoning Enhanced Programming Agent for RTL Verification</div>
         <div class="pub-authors"><strong>Yujie Zhao</strong>, Zhijing Wu, Boqin Yuan, Zhongming Yu, Hejia Zhang, Wentao Ni, Chia-Tung Ho, Haoxing Ren, Jishen Zhao</div>
         <div class="pub-venue">DAC 2026</div>
@@ -254,7 +306,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <a href="https://github.com/stable-lab/Pro-V" target="_blank">Code</a>
         </div>
       </li>
-      <li class="publication-item">
+
+      <li class="publication-item" data-selected="1" data-tags="rl agentsys">
         <div class="pub-title">Stronger-MAS: Multi-Agent Reinforcement Learning for Collaborative LLMs</div>
         <div class="pub-authors"><strong>Yujie Zhao</strong>, Lanxiang Hu, Yang Wang, Minmin Hou, Hao Zhang, Ke Ding, Jishen Zhao</div>
         <div class="pub-venue">ICLR 2026</div>
@@ -264,10 +317,44 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </div>
       </li>
 
-     
+      <li class="publication-item" data-selected="0" data-tags="memory agentsys">
+        <div class="pub-title">AgentKVShift: Efficient KV Cache Reuse for Agentic Memory Systems</div>
+        <div class="pub-authors">Nilesh Prasad Pandey, Jason Kong, Lanxiang Hu, Quanling Zhao, <strong>Yujie Zhao</strong>, Onat Gungor, Hao Zhang, Tajana Rosing</div>
+        <div class="pub-venue">NeurIPS 2026</div>
+        <div class="pub-links">
+          <a href="https://arxiv.org/abs/2607.21604" target="_blank">Paper</a>
+        </div>
+      </li>
 
+      <li class="publication-item" data-selected="0" data-tags="arch">
+        <div class="pub-title">JetSpec: Breaking the Scaling Ceiling of Speculative Decoding with Parallel Tree Drafting</div>
+        <div class="pub-authors">Lanxiang Hu, Zhaoxiang Feng, Yulun Wu, Haoran Yuan, <strong>Yujie Zhao</strong>, Yu-Yang Qian, Bojun Wang, Peng Zhao, Daxin Jiang, Yibo Zhu, Tajana Rosing, Hao Zhang</div>
+        <div class="pub-venue">arXiv 2026</div>
+        <div class="pub-links">
+          <a href="https://arxiv.org/abs/2606.18394" target="_blank">Paper</a>
+        </div>
+      </li>
 
-      <li class="publication-item">
+      <li class="publication-item" data-selected="0" data-tags="memory agentsys arch">
+        <div class="pub-title">Multi-Agent Memory from a Computer Architecture Perspective: Visions and Challenges Ahead</div>
+        <div class="pub-authors">Zhongming Yu, Naicheng Yu, Hejia Zhang, Wentao Ni, Mingrui Yin, Jiaying Yang, <strong>Yujie Zhao</strong>, Jishen Zhao</div>
+        <div class="pub-venue">ASPLOS 2026 Workshop</div>
+        <div class="pub-links">
+          <a href="https://arxiv.org/abs/2603.10062" target="_blank">Paper</a>
+        </div>
+      </li>
+
+      <li class="publication-item" data-selected="0" data-tags="eval">
+        <div class="pub-title">Benchmarking Scientific Understanding and Reasoning for Video Generation using VideoScience-Bench</div>
+        <div class="pub-authors">Lanxiang Hu, Abhilash Shankarampeta, Yixin Huang, Zilin Dai, Haoyang Yu, <strong>Yujie Zhao</strong>, Haoqiang Kang, Daniel Zhao, Tajana Rosing, Hao Zhang</div>
+        <div class="pub-venue">ECCV 2026</div>
+        <div class="pub-links">
+          <a href="https://arxiv.org/abs/2512.02942" target="_blank">Paper</a> |
+          <a href="https://github.com/hao-ai-lab/VideoScience" target="_blank">Code</a>
+        </div>
+      </li>
+
+      <li class="publication-item" data-selected="1" data-tags="agent agentsys">
         <div class="pub-title">MAGE: A Multi-Agent Engine for Automated RTL Code Generation</div>
         <div class="pub-authors"><strong>Yujie Zhao*</strong>, Hejia Zhang*, Hanxian Huang, Zhongming Yu, Jishen Zhao</div>
         <div class="pub-venue">DAC 2025</div>
@@ -277,7 +364,17 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </div>
       </li>
 
-      <li class="publication-item">
+      <li class="publication-item" data-selected="0" data-tags="agent">
+        <div class="pub-title">OrcaLoca: An LLM Agent Framework for Software Issue Localization</div>
+        <div class="pub-authors">Zhongming Yu*, Hejia Zhang*, <strong>Yujie Zhao</strong>, Hanxian Huang, Matrix Yao, Ke Ding, Jishen Zhao</div>
+        <div class="pub-venue">ICML 2025</div>
+        <div class="pub-links">
+          <a href="https://arxiv.org/abs/2502.00350" target="_blank">Paper</a> |
+          <a href="https://github.com/fishmingyu/OrcaLoca" target="_blank">Code</a>
+        </div>
+      </li>
+
+      <li class="publication-item" data-selected="1" data-tags="rl">
         <div class="pub-title">RA-PbRL: Provably Efficient Risk-Aware Preference-Based Reinforcement Learning</div>
         <div class="pub-authors"><strong>Yujie Zhao</strong>, Jose Aguilar Escamilla, Weyl Lu, Huazheng Wang</div>
         <div class="pub-venue">NeurIPS 2024</div>
@@ -287,8 +384,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </div>
       </li>
 
-
-      <li class="publication-item">
+      <li class="publication-item" data-selected="1" data-tags="arch">
         <div class="pub-title">3D-Carbon: An Analytical Carbon Modeling Tool for 3D and 2.5D Integrated Circuits</div>
         <div class="pub-authors"><strong>Yujie Zhao</strong>, Yang Zhao, Cheng Wan, Yingyan (Celine) Lin</div>
         <div class="pub-venue">DAC 2024</div>
@@ -299,45 +395,69 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </li>
     </ul>
   </div>
-</div>
 
-<div class="publications section-spacing">
-  <h1 class="md-heading text-left section-title">
-    <img src="images/icon/co1.gif" class="icon" alt="Description of the icon">
-    Selected Collaborated Publications and Manuscripts
-  </h1>
-
-  <div class="pub-list">
-    <ul class="publication-list">
-      <li class="publication-item">
-        <div class="pub-title">HiddenRAG: Minimizing Retrieval-Augmented Generation Latency via In-Storage Processing</div>
-        <div class="pub-authors">Zhongzhi Yu, <strong>Yujie Zhao</strong>, Sixu Li, Yujie Wang, Chaojian Li, Amrit Khera, Shruti Belgali, Yang (Katie) Zhao, Yingyan (Celine) Lin</div>
-        <div class="pub-venue">IEEE/ACM ICCAD 2026</div>
-      </li>
-
-      <li class="publication-item">
-        <div class="pub-title">Benchmarking Scientific Understanding and Reasoning for Video Generation using VideoScience-Bench</div>
-        <div class="pub-authors">Lanxiang Hu, Abhilash Shankarampeta, Yixin Huang, Zilin Dai, Haoyang Yu, <strong>Yujie Zhao</strong>, Haoqiang Kang, Daniel Zhao, Tajana Rosing, Hao Zhang</div>
-        <div class="pub-venue">ECCV 2026</div>
-        <div class="pub-links">
-          <a href="https://arxiv.org/abs/2512.02942" target="_blank">Paper</a> |
-          <a href="https://github.com/hao-ai-lab/VideoScience" target="_blank">Code</a>
-        </div>
-      </li>
-
-      <li class="publication-item">
-        <div class="pub-title">OrcaLoca: An LLM Agent Framework for Software Issue Localization</div>
-        <div class="pub-authors">Zhongming Yu*, Hejia Zhang*, <strong>Yujie Zhao</strong>, Hanxian Huang, Matrix Yao, Ke Ding, Jishen Zhao</div>
-        <div class="pub-venue">ICML 2025</div>
-        <div class="pub-links">
-          <a href="https://arxiv.org/abs/2502.00350" target="_blank">Paper</a> |
-          <a href="https://github.com/fishmingyu/OrcaLoca" target="_blank">Code</a>
-        </div>
-      </li>
-
-    </ul>
+  <div class="pub-expand">
+    <button type="button" id="pub-toggle" aria-expanded="false">Show full list</button>
   </div>
+  <p class="pub-empty" style="display:none">No first/second-author papers in this category &mdash; expand the full list to see more.</p>
 </div>
+
+<script type="text/javascript">
+(function() {
+  var TAG_LABELS = {agent: 'Agent', rl: 'RL / Post-Training', memory: 'Agent Memory', eval: 'Agent Evaluation', agentsys: 'Agent System', arch: 'System / Arch'};
+  var TAG_ORDER = Object.keys(TAG_LABELS);
+  var items = document.querySelectorAll('#publications .publication-item');
+  var toggle = document.getElementById('pub-toggle');
+  var empty = document.querySelector('#publications .pub-empty');
+  var state = {filter: 'all', full: false};
+
+  // Render topic chips from data-tags so tags live in one place.
+  Array.prototype.forEach.call(items, function(li) {
+    var tags = li.getAttribute('data-tags').split(/\s+/).filter(Boolean)
+      .sort(function(a, b) { return TAG_ORDER.indexOf(a) - TAG_ORDER.indexOf(b); });
+    if (!tags.length) return;
+    var box = document.createElement('div');
+    box.className = 'pub-tags';
+    tags.forEach(function(t) {
+      var chip = document.createElement('span');
+      chip.className = 'pub-tag pub-tag-' + t;
+      chip.textContent = TAG_LABELS[t];
+      box.appendChild(chip);
+    });
+    li.querySelector('.pub-venue').insertAdjacentElement('afterend', box);
+  });
+
+  function render() {
+    var shown = 0, total = 0, selected = 0;
+    Array.prototype.forEach.call(items, function(li) {
+      var tags = li.getAttribute('data-tags').split(/\s+/);
+      var okTag = state.filter === 'all' || tags.indexOf(state.filter) !== -1;
+      var isSel = li.getAttribute('data-selected') === '1';
+      var show = okTag && (state.full || isSel);
+      li.style.display = show ? '' : 'none';
+      if (show) shown++;
+      if (okTag) { total++; if (isSel) selected++; }
+    });
+    empty.style.display = shown ? 'none' : 'block';
+    // Counts follow the active filter; hide the toggle when expanding would add nothing.
+    toggle.parentNode.style.display = total > selected ? '' : 'none';
+    toggle.textContent = state.full ? 'Show first / second-author only' : 'Show full list (' + total + ')';
+    toggle.setAttribute('aria-expanded', state.full ? 'true' : 'false');
+  }
+
+  Array.prototype.forEach.call(document.querySelectorAll('#publications .pub-filter'), function(btn) {
+    btn.addEventListener('click', function() {
+      document.querySelector('#publications .pub-filter.active').classList.remove('active');
+      btn.classList.add('active');
+      state.filter = btn.getAttribute('data-filter');
+      render();
+    });
+  });
+  toggle.addEventListener('click', function() { state.full = !state.full; render(); });
+  render();
+})();
+</script>
+
 
 </div>
 
@@ -386,7 +506,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </div>
 	<div class="footer-col footer-col-3">
     <a href="https://hits.seeyoufarm.com"><img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fnorahyujiezhao.github.io&count_bg=%2378afd7&title_bg=%23b3c3ef&icon=&icon_color=%23E7E7E7&title=hits&edge_flat=false"/></a>
-		<p class="text">Last updated: September, 2026.<br>The style of this website is borrowed from <a href='http://hexianghu.com/'>Hexiang Hu's</a>.</p>
+		<p class="text">Last updated: October, 2026.<br>The style of this website is borrowed from <a href='http://hexianghu.com/'>Hexiang Hu's</a>.</p>
 	</div>
   </div>
   </div>
