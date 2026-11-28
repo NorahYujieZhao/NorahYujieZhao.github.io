@@ -230,6 +230,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     News
   </h1>
   <ul class="news-list">
+    <li class="indented" data-date="[Nov, 2026]">Released <a href="https://roboclockai.github.io/" target="_blank">RoboClock</a>, a unified benchmark for time-aware robotic intelligence: 60 manipulation tasks with a latency-aligned evaluation protocol.</li>
     <li class="indented" data-date="[Sep, 2026]">Our paper HiddenRAG was accepted to ICCAD 2026.</li>
     <li class="indented" data-date="[Sep, 2026]">Our collaborative paper VideoScience-Bench was accepted to ECCV 2026.</li>
     <li class="indented" data-date="[May, 2026]">Released our paper <a href="https://arxiv.org/abs/2605.14212" target="_blank">MetaAgent-X</a> on end-to-end reinforcement learning for automatic multi-agent systems.</li>
@@ -262,12 +263,25 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <button type="button" class="pub-filter" data-filter="memory">Agent Memory</button>
       <button type="button" class="pub-filter" data-filter="eval">Agent Evaluation</button>
       <button type="button" class="pub-filter" data-filter="agentsys">Agent System</button>
+      <button type="button" class="pub-filter" data-filter="embodied">Embodied AI</button>
       <button type="button" class="pub-filter" data-filter="arch">System / Arch</button>
     </div>
   </div>
 
   <div class="pub-list">
     <ul class="publication-list">
+
+      <li class="publication-item" data-selected="1" data-tags="agent eval embodied">
+        <div class="pub-title">RoboClock: A Unified Benchmark for Time-Aware Robotic Intelligence</div>
+        <div class="pub-authors"><strong>Yujie Zhao</strong>, Anthony L. Hu, Zimeng Huang, Zhijing Wu, Luobin Wang, Richard Li, Shrivas Sudharsan, Henrik I Christensen, Jishen Zhao</div>
+        <div class="pub-venue">Under Review, 2026</div>
+        <div class="pub-links">
+          <a href="https://arxiv.org/abs/2611.32233" target="_blank">Paper</a> |
+          <a href="https://roboclockai.github.io/" target="_blank">Website</a> |
+          <a href="https://github.com/roboclockai/roboclock" target="_blank">Code</a> |
+          <a href="https://huggingface.co/datasets/Roboclockai/roboclock-assets" target="_blank">Dataset</a>
+        </div>
+      </li>
 
       <li class="publication-item" data-selected="1" data-tags="agent memory eval">
         <div class="pub-title">AMA-Bench: Evaluating Long-Horizon Memory for Agentic Applications</div>
@@ -404,7 +418,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 <script type="text/javascript">
 (function() {
-  var TAG_LABELS = {agent: 'Agent', rl: 'RL / Post-Training', memory: 'Agent Memory', eval: 'Agent Evaluation', agentsys: 'Agent System', arch: 'System / Arch'};
+  var TAG_LABELS = {agent: 'Agent', rl: 'RL / Post-Training', memory: 'Agent Memory', eval: 'Agent Evaluation', agentsys: 'Agent System', embodied: 'Embodied AI', arch: 'System / Arch'};
   var TAG_ORDER = Object.keys(TAG_LABELS);
   var items = document.querySelectorAll('#publications .publication-item');
   var toggle = document.getElementById('pub-toggle');
@@ -506,7 +520,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </div>
 	<div class="footer-col footer-col-3">
     <a href="https://hits.seeyoufarm.com"><img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fnorahyujiezhao.github.io&count_bg=%2378afd7&title_bg=%23b3c3ef&icon=&icon_color=%23E7E7E7&title=hits&edge_flat=false"/></a>
-		<p class="text">Last updated: October, 2026.<br>The style of this website is borrowed from <a href='http://hexianghu.com/'>Hexiang Hu's</a>.</p>
+		<p class="text">Last updated: November, 2026.<br>The style of this website is borrowed from <a href='http://hexianghu.com/'>Hexiang Hu's</a>.</p>
 	</div>
   </div>
   </div>
